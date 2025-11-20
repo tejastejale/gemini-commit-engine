@@ -1,4 +1,4 @@
-# git-smart-commit
+# gemini-commit-engine
 
 A simple tool that generates a clean, single-line commit message from your `git diff` using Gemini.  
 It includes a PowerShell function (`cmt`) that runs your Python script, extracts the generated commit command, and copies it directly to your clipboard.
